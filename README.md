@@ -1,87 +1,111 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<img src="banner.svg" alt="DropZone — Linux Network Visualization by Zuhaib Hassan Malik" width="100%">
+\<img src="banner.svg" alt="DropZone by Zuhaib Hassan Malik" width="100%">
 
 # DROPZONE
 
 ### SEE WHERE YOUR COMPUTER COMMUNICATES.
 
-**A real-time network connection visualizer for Linux.**
+**Real-time network connection visualization for Linux.**
 
-<img src="https://img.shields.io/badge/VERSION-2.1.0-c4001d?style=for-the-badge" alt="Version">
-<img src="https://img.shields.io/badge/PLATFORM-LINUX-111111?style=for-the-badge&logo=linux&logoColor=white" alt="Linux">
-<img src="https://img.shields.io/badge/PYTHON-3.9%2B-111111?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/ORIGIN-KASHMIR-8a0303?style=for-the-badge" alt="Made in Kashmir">
+\<br>
 
-[Features](#-features) • [Installation](#-installation) • [Usage](#-usage) • [Screenshots](#-screenshots) • [Developer](#-developer)
+\<img src="[https://img.shields.io/badge/VERSION-2.1.0-c4001d?style=for-the-badge](https://img.shields.io/badge/VERSION-2.1.0-c4001d?style=for-the-badge)" alt="Version 2.1.0"> \<img src="[https://img.shields.io/badge/PLATFORM-LINUX-171717?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/PLATFORM-LINUX-171717?style=for-the-badge\&logo=linux\&logoColor=white)" alt="Linux"> \<img src="[https://img.shields.io/badge/PYTHON-3.9%2B-171717?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/PYTHON-3.9%2B-171717?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"> \<img src="[https://img.shields.io/badge/MADE_IN-KASHMIR-8a0303?style=for-the-badge](https://img.shields.io/badge/MADE_IN-KASHMIR-8a0303?style=for-the-badge)" alt="Made in Kashmir">
+
+\<br>\<br>
+
+[Explore Features](#-features) · [Installation](#-installation) · [Screenshots](#-screenshots) · [Developer](#-developer)
+
+\<br>
+
+
+\
+
+
+\</div>
 
 ---
 
-</div>
+## ◈ ABOUT DROPZONE
 
-## ◈ Overview
+**DropZone** is a Linux-based network monitoring and geographical visualization tool developed by **Zuhaib Hassan Malik**, known online as **CyberNetX**.
 
-**DropZone** is a Linux-based network monitoring and geographical visualization tool created by **Zuhaib Hassan Malik (CyberNetX)**.
+Your computer communicates with remote servers constantly — when browsing websites, using applications, accessing APIs, or connecting to online services.
 
-It provides a visual perspective on how your computer communicates with the internet.
+But where are those connections actually going?
 
-Instead of simply displaying IP addresses, ports, and connection logs, DropZone transforms network activity into an interactive geographical experience.
+DropZone brings that activity to life through an interactive world map, transforming network connection information into a visual experience.
 
-Watch your computer's network connections appear on a live world map, explore estimated server locations, identify communicating applications, and observe measured TCP traffic activity.
+Explore which applications are communicating, discover estimated geographical server locations, and observe network connections between your device and remote destinations.
 
-Whether you're browsing websites, using development environments, connecting to APIs, or communicating with remote services, DropZone helps you understand where your computer is communicating.
+Instead of simply reading connection logs and IP addresses, **see where your computer communicates.**
 
-> Your computer communicates with servers every second. DropZone helps you see where.
+\<div align="center">
 
-## ◈ Screenshots
+**YOUR NETWORK. YOUR CONNECTIONS. VISUALIZED.**
 
-<div align="center">
+\</div>
 
-### DARK INTERFACE
+---
 
-<img src="dark.png" alt="DropZone Dark Interface" width="100%">
+## ◈ SCREENSHOTS
 
-### LIGHT INTERFACE
+\<div align="center">
 
-<img src="light.png" alt="DropZone Light Interface" width="100%">
+### DARK MODE
 
-</div>
+\<img src="dark.png" alt="DropZone — Dark Interface" width="100%">
 
-*Screenshots demonstrate the interface using sample data.*
+\<br>
 
-## ✦ Features
+### LIGHT MODE
 
-| Feature | Description |
-|---|---|
-| 🌍 Interactive World Map | Visualize remote server locations geographically. |
-| 🔴 Live Connections | Observe active network connections from your device. |
-| ⚡ Traffic Visualization | Animated connection lines and moving indicators for measured TCP traffic. |
-| 📍 Server Geolocation | View estimated country, region, and city information where available. |
-| 📦 Application Monitoring | Identify applications communicating over the network. |
-| 🔎 Smart Filtering | Filter connections by application, protocol, address, or city. |
-| 🧊 Liquid Glass UI | Modern interface with dark and light themes. |
-| 📊 Session History | Review recorded connection activity. |
-| 📁 CSV Export | Export session information for further analysis. |
-| 🔒 Privacy Focus | Offline IP geolocation lookup without packet-content inspection or analytics. |
+\<img src="light.png" alt="DropZone — Light Interface" width="100%">
 
-## ◈ Installation
+\</div>
 
-DropZone supports Debian-based Linux distributions.
+\<sub>Note: Screenshots may contain sample or demonstration data.\</sub>
 
-**Supported platforms include:**
+---
+
+## ✦ FEATURES
+
+| Feature                       | Description                                                                          |
+| :---------------------------- | :----------------------------------------------------------------------------------- |
+| 🌍 Interactive World Map      | Explore geographical destinations of network connections.                            |
+| 🔴 Live Connection Monitoring | Observe active connections originating from your device.                             |
+| ⚡ Traffic Visualization       | Animated connection paths and moving indicators for measured TCP traffic.            |
+| 📍 IP Geolocation             | View estimated server locations, including country, region and city where available. |
+| 📦 Application Monitoring     | Identify applications communicating over the network.                                |
+| 🔎 Advanced Filtering         | Filter by application, protocol, IP address and city.                                |
+| 🧊 Liquid Glass Interface     | Modern visual experience with dark and light themes.                                 |
+| 📊 Session History            | Review previously recorded connection activity.                                      |
+| 📁 CSV Export                 | Export session information for further analysis.                                     |
+| 🔒 Privacy Focused            | Offline IP geolocation lookup without packet-content inspection or analytics.        |
+
+---
+
+## ◈ INSTALLATION
+
+DropZone is designed for Debian-based Linux distributions.
+
+**Supported distributions**
+
 - Kali Linux
+- Debian
 - Ubuntu
 - Linux Mint
-- Debian
 - Other compatible Debian-based distributions
 
-### 1. Download
+### 01 — Download
 
-Download the latest `.deb` package from the [GitHub Releases](../../releases/latest) page.
+Get the latest installation package from:
 
-### 2. Install
+[**Download DropZone — Latest Release**](../../releases/latest)
 
-Open your terminal:
+### 02 — Install
+
+Open your terminal and navigate to your Downloads directory:
 
 ```bash
 cd ~/Downloads
@@ -89,124 +113,178 @@ sudo apt update
 sudo apt install ./dropzone_2.1.0_all.deb
 ```
 
-### 3. Launch
+### 03 — Launch
 
-Start DropZone from your application menu or terminal:
+Launch DropZone from your application menu or execute:
 
 ```bash
 dropzone
 ```
 
-## ◈ Usage
+---
 
-DropZone provides multiple launch options.
+## ◈ USAGE
 
-| Command | Description |
-|---|---|
-| `dropzone` | Launch the desktop application. |
-| `dropzone --browser` | Launch through your web browser. |
-| `dropzone --no-open` | Start the local server without automatically opening a browser. |
-| `sudo apt remove dropzone` | Uninstall DropZone. |
+DropZone provides different launch options depending on your workflow.
 
-Run DropZone as your normal Linux user, not with `sudo`.
+| Command                    | Description                                                     |
+| :------------------------- | :-------------------------------------------------------------- |
+| `dropzone`                 | Launch the desktop application.                                 |
+| `dropzone --browser`       | Open DropZone through your browser.                             |
+| `dropzone --no-open`       | Start the local server without opening a browser automatically. |
+| `sudo apt remove dropzone` | Remove DropZone from your system.                               |
 
-On first launch, select **Set Origin** and configure your location.
+**First-time setup:** Launch DropZone, select `Set Origin`, and configure your location.
 
-### Optional Firefox Integration
+Run DropZone as your normal Linux user rather than using `sudo`.
 
-To enable website names in Firefox:
+### OPTIONAL FIREFOX INTEGRATION
+
+To enable website-name identification in Firefox:
 
 1. Open `about:debugging#/runtime/this-firefox`.
 2. Select **Load Temporary Add-on**.
-3. Select:
+3. Select the following manifest:
 
 ```text
 /usr/share/dropzone/firefox/manifest.json
 ```
 
-## ◈ How It Works
+---
 
-DropZone observes network connection information available on your Linux system and presents it through a graphical interface.
+## ◈ HOW DROPZONE WORKS
 
-Its visualization combines:
+DropZone collects available network connection information from your Linux system and presents it through an interactive visualization.
+
+Its graphical representation combines:
 
 - Local application and connection information.
 - Remote IP addresses and connection details.
-- Geographical IP lookup information.
-- TCP traffic measurements where available.
-- Graphical representations of network communication.
+- IP-based geographical lookup.
+- Available TCP traffic measurements.
+- Visual connection paths between your device and remote destinations.
 
-### Important Technical Notes
+### IMPORTANT: LOCATION ACCURACY
 
-DropZone's geographical visualization represents estimated IP-based locations, not the physical location of a server with guaranteed precision.
+Network geolocation should not be confused with exact physical server tracking.
 
-- VPNs, proxies, and CDNs can affect displayed locations.
-- Map lines represent visual connections, not actual traceroute paths.
-- UDP connections do not provide the same traffic-speed measurements as TCP.
+- IP-based locations are estimates.
+- VPNs, proxies and CDNs may influence displayed locations.
+- Visual map lines are representations, not actual traceroute paths.
+- UDP traffic does not provide the same traffic-speed measurements as TCP.
 - Very short-lived connections may not always be captured.
-- Application identification depends on available system-level connection information.
-
-## ◈ Privacy & Security
-
-DropZone is designed to provide network visibility while respecting user privacy.
-
-- Does not inspect packet contents.
-- Does not require centralized analytics.
-- Uses offline IP geolocation lookup.
-- Runs locally on your Linux system.
-
-Always review the source code and permissions before running software on your system.
-
-## ◈ About the Developer
-
-<div align="center">
-
-### ZUHAIB HASSAN MALIK
-
-**CYBERNETX**
-
-Cybersecurity Student · Linux Developer · Independent Software Developer
-
-</div>
-
-DropZone is conceptualized and developed by **Zuhaib Hassan Malik**, known online as **CyberNetX**, a cybersecurity enthusiast from Kashmir, India.
-
-His interests include Linux development, network security, web application security, digital privacy, penetration testing, and building practical cybersecurity tools.
-
-Through independent projects and experimentation, he aims to make complex technical concepts more accessible through useful software and interactive experiences.
-
-**Other projects:**
-- PortStory
-- GlassStack
-- PanicLock
-
-## ◈ Credits & Acknowledgements
-
-- Original project concept and development: **Zuhaib Hassan Malik (CyberNetX)**.
-- Based on GhostWire.
-- IP Geolocation data by [DB-IP](https://db-ip.com/) — CC BY 4.0.
-- Geographical map outlines from [Natural Earth](https://www.naturalearthdata.com/) — Public Domain.
-
-## ◈ License
-
-Please refer to the repository's LICENSE file for licensing terms.
 
 ---
 
-<div align="center">
+## ◈ PRIVACY & SECURITY
 
-<img src="logo.png" alt="CyberNetX Logo" width="100">
+DropZone is designed around local network visibility.
 
-### DROPZONE
+- No packet-content inspection.
+- No centralized analytics requirement.
+- Offline IP geolocation lookup.
+- Local application-based network visibility.
+
+DropZone is intended for monitoring your own system and understanding its network communications.
+
+---
+
+## ◈ ABOUT THE DEVELOPER
+
+\<div align="center">
+
+\<img src="logo.png" alt="CyberNetX Logo" width="130">
+
+# ZUHAIB HASSAN MALIK
+
+### CYBERNETX
+
+**Cybersecurity Enthusiast · Independent Developer · Security Researcher**
+
+*Kashmir, India*
+
+\</div>
+
+**Zuhaib Hassan Malik**, recognized online as **CyberNetX**, is a cybersecurity enthusiast from Kashmir, India, interested in understanding how technology, networks and digital systems work.
+
+His interests include:
+
+- Web application security.
+- Network security and analysis.
+- Penetration testing and ethical hacking.
+- Digital privacy and security awareness.
+- Cybersecurity research and experimentation.
+- Building practical cybersecurity utilities.
+
+DropZone is one of his independent projects, created to make network communication easier to observe and understand through an interactive visual experience.
+
+**Other projects:** PortStory · GlassStack · PanicLock
+
+---
+
+## ☕ SUPPORT THE DEVELOPER
+
+\<div align="center">
+
+### LIKE USING DROPZONE?
+
+Independent projects grow with community support.
+
+If DropZone has been useful to you, consider supporting its continued development.
+
+\<br>
+
+\<a href="[https://razorpay.me/@cybernetxe](https://razorpay.me/@cybernetxe)">
+\<img src="[https://img.shields.io/badge/%E2%98%95%20BUY%20ME%20A%20COFFEE-SUPPORT%20DEVELOPMENT-FFD43B?style=for-the-badge&logoColor=111111](https://img.shields.io/badge/%E2%98%95%20BUY%20ME%20A%20COFFEE-SUPPORT%20DEVELOPMENT-FFD43B?style=for-the-badge\&logoColor=111111)" alt="Buy Me a Coffee — Support Development">
+\</a>
+
+\<br>\<br>
+
+**Your support helps independent developers build more useful tools.**
+
+\<sub>Powered by Razorpay · Secure payment through Razorpay's hosted payment page.\</sub>
+
+\</div>
+
+---
+
+## ◈ CREDITS & ACKNOWLEDGEMENTS
+
+- **Project Creator:** Zuhaib Hassan Malik (CyberNetX).
+- **Original project basis:** GhostWire.
+- **IP Geolocation:** [DB-IP](https://db-ip.com/) — CC BY 4.0.
+- **Geographical Data:** [Natural Earth](https://www.naturalearthdata.com/) — Public Domain.
+
+Please refer to the original project and applicable third-party licenses for their respective attribution requirements.
+
+---
+
+## ◈ LICENSE
+
+Refer to the repository's `LICENSE` file for licensing and distribution terms.
+
+---
+
+\<div align="center">
+
+\<img src="logo.png" alt="CyberNetX" width="85">
+
+# DROPZONE
 
 **SEE WHERE YOUR COMPUTER COMMUNICATES.**
 
 Built with curiosity. Developed in Kashmir.
 
-**Developed by [Zuhaib Hassan Malik](https://github.com/YOUR_GITHUB_USERNAME)**
+### CREATED BY ZUHAIB HASSAN MALIK
 
-[⭐ Star this repository](../../stargazers) · [🐛 Report an issue](../../issues) · [⬇ Download](../../releases)
+**CYBERNETX**
 
-<sub>© 2026 Zuhaib Hassan Malik · CyberNetX. All rights reserved.</sub>
+\<br>
 
-</div>
+[⭐ STAR PROJECT](../../stargazers) · [⬇ DOWNLOAD](../../releases/latest) · [🐛 REPORT ISSUE](../../issues)
+
+\<br>
+
+\<sub>© 2026 Zuhaib Hassan Malik · CyberNetX\</sub>
+
+\</div>
